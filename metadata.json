@@ -1,0 +1,5 @@
+{
+  "name": "MediGuide AI",
+  "description": "A web-based healthcare assistant providing guided interviews, RAG-enhanced medical insights, and doctor-ready reports with strict safety guardrails.",
+  "requestFramePermissions": []
+}
